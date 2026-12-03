@@ -1897,16 +1897,6 @@
       {
         "brand": "Florida's Natural",
         "category": "test1",
-        "description": "Florida's Natural Original Orange Juice No Pulp",
-        "size": "64 fl oz",
-        "price": 4.79,
-        "on_sale": false,
-        "unit_price": 0.075,
-        "unit": "fl oz"
-      },
-      {
-        "brand": "Florida's Natural",
-        "category": "test1",
         "description": "Florida's Natural Home Squeezed Orange Juice",
         "size": "64 fl oz",
         "price": 4.79,
@@ -1922,6 +1912,16 @@
         "price": 3.79,
         "on_sale": false,
         "unit_price": 0.059,
+        "unit": "fl oz"
+      },
+      {
+        "brand": "Florida's Natural",
+        "category": "test1",
+        "description": "Florida's Natural Original Orange Juice No Pulp",
+        "size": "64 fl oz",
+        "price": 4.79,
+        "on_sale": false,
+        "unit_price": 0.075,
         "unit": "fl oz"
       },
       {

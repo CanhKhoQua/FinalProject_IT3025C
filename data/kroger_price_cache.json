@@ -2,7 +2,7 @@
   "eggs": {
     "store": "Kroger - University Plaza (1 W Corry St, Cincinnati)",
     "zip_code": "45221",
-    "fetched_on": "2026-12-01",
+    "fetched_on": "2026-12-03",
     "rows": [
       {
         "brand": "Simple Truth",
@@ -199,7 +199,7 @@
   "bread": {
     "store": "Kroger - University Plaza (1 W Corry St, Cincinnati)",
     "zip_code": "45221",
-    "fetched_on": "2026-12-01",
+    "fetched_on": "2026-12-03",
     "rows": [
       {
         "brand": "Wonder",
@@ -356,7 +356,7 @@
   "butter": {
     "store": "Kroger - University Plaza (1 W Corry St, Cincinnati)",
     "zip_code": "45221",
-    "fetched_on": "2026-12-01",
+    "fetched_on": "2026-12-03",
     "rows": [
       {
         "brand": "Kroger",
@@ -409,23 +409,13 @@
         "unit": "oz"
       },
       {
-        "brand": "Kerrygold",
-        "category": "Dairy",
-        "description": "Kerrygold Pure Irish Butter",
-        "size": "8 oz",
-        "price": 5.29,
-        "on_sale": false,
-        "unit_price": 0.661,
-        "unit": "oz"
-      },
-      {
         "brand": "Challenge",
         "category": "Dairy",
         "description": "Challenge Butter\u00ae Salted Butter",
         "size": "1 lb",
-        "price": 5.39,
-        "on_sale": true,
-        "unit_price": 0.337,
+        "price": 5.99,
+        "on_sale": false,
+        "unit_price": 0.374,
         "unit": "oz"
       },
       {
@@ -441,21 +431,21 @@
       {
         "brand": "Land O' Lakes",
         "category": "Dairy",
-        "description": "Land O\u2019 Lakes Olive Oil and Sea Salt Butter Spread",
-        "size": "7 oz",
-        "price": 3.49,
-        "on_sale": false,
-        "unit_price": 0.499,
-        "unit": "oz"
-      },
-      {
-        "brand": "Land O' Lakes",
-        "category": "Dairy",
         "description": "Land O' Lakes Butter with Canola Oil",
         "size": "24 oz",
         "price": 6.99,
         "on_sale": false,
         "unit_price": 0.291,
+        "unit": "oz"
+      },
+      {
+        "brand": "Land O' Lakes",
+        "category": "Dairy",
+        "description": "Land O\u2019 Lakes Olive Oil and Sea Salt Butter Spread",
+        "size": "7 oz",
+        "price": 3.49,
+        "on_sale": false,
+        "unit_price": 0.499,
         "unit": "oz"
       },
       {
@@ -473,9 +463,9 @@
         "category": "Dairy",
         "description": "Challenge Unsalted Butter",
         "size": "1 lb",
-        "price": 5.39,
-        "on_sale": true,
-        "unit_price": 0.337,
+        "price": 5.99,
+        "on_sale": false,
+        "unit_price": 0.374,
         "unit": "oz"
       },
       {
@@ -523,7 +513,7 @@
   "cheese": {
     "store": "Kroger - University Plaza (1 W Corry St, Cincinnati)",
     "zip_code": "45221",
-    "fetched_on": "2026-12-01",
+    "fetched_on": "2026-12-03",
     "rows": [
       {
         "brand": "Kroger",
@@ -616,16 +606,6 @@
         "unit": "oz"
       },
       {
-        "brand": "Kroger",
-        "category": "Automotive",
-        "description": "Kroger\u00ae Shredded Parmesan Cheese",
-        "size": "6 oz",
-        "price": 2,
-        "on_sale": false,
-        "unit_price": 0.333,
-        "unit": "oz"
-      },
-      {
         "brand": "Philadelphia",
         "category": "Automotive",
         "description": "Philadelphia Original Cream Cheese",
@@ -633,6 +613,16 @@
         "price": 3.49,
         "on_sale": false,
         "unit_price": 0.436,
+        "unit": "oz"
+      },
+      {
+        "brand": "Kroger",
+        "category": "Automotive",
+        "description": "Kroger\u00ae Shredded Parmesan Cheese",
+        "size": "6 oz",
+        "price": 2,
+        "on_sale": false,
+        "unit_price": 0.333,
         "unit": "oz"
       },
       {
@@ -650,7 +640,7 @@
   "yogurt": {
     "store": "Kroger - University Plaza (1 W Corry St, Cincinnati)",
     "zip_code": "45221",
-    "fetched_on": "2026-12-01",
+    "fetched_on": "2026-12-03",
     "rows": [
       {
         "brand": "Fage",
@@ -763,14 +753,14 @@
         "unit": "oz"
       },
       {
-        "brand": "Chobani",
+        "brand": "Stonyfield Organic",
         "category": "Dairy",
-        "description": "Chobani Strawberry Banana on the Bottom Low-Fat Greek Yogurt 4 Count",
-        "size": "4 ct / 5.3 oz",
-        "price": 5.49,
+        "description": "Stonyfield Smooth & Creamy Whole Milk Plain Yogurt",
+        "size": "32 oz",
+        "price": 6.99,
         "on_sale": false,
-        "unit_price": 1.373,
-        "unit": "ct"
+        "unit_price": 0.218,
+        "unit": "oz"
       },
       {
         "brand": "Siggi's",
@@ -783,14 +773,24 @@
         "unit": "oz"
       },
       {
-        "brand": "Stonyfield Organic",
+        "brand": "Noosa",
         "category": "Dairy",
-        "description": "Stonyfield Smooth & Creamy Whole Milk Plain Yogurt",
-        "size": "32 oz",
-        "price": 6.99,
+        "description": "Noosa Blackberry Yogurt",
+        "size": "8 oz",
+        "price": 2.49,
         "on_sale": false,
-        "unit_price": 0.218,
+        "unit_price": 0.311,
         "unit": "oz"
+      },
+      {
+        "brand": "Chobani",
+        "category": "Dairy",
+        "description": "Chobani Strawberry Banana on the Bottom Low-Fat Greek Yogurt 4 Count",
+        "size": "4 ct / 5.3 oz",
+        "price": 5.49,
+        "on_sale": false,
+        "unit_price": 1.373,
+        "unit": "ct"
       },
       {
         "brand": "Fage",
@@ -800,16 +800,6 @@
         "price": 1.59,
         "on_sale": false,
         "unit_price": 0.3,
-        "unit": "oz"
-      },
-      {
-        "brand": "Noosa",
-        "category": "Dairy",
-        "description": "Noosa Blackberry Yogurt",
-        "size": "8 oz",
-        "price": 2.49,
-        "on_sale": false,
-        "unit_price": 0.311,
         "unit": "oz"
       },
       {
@@ -837,7 +827,7 @@
   "pasta": {
     "store": "Kroger - University Plaza (1 W Corry St, Cincinnati)",
     "zip_code": "45221",
-    "fetched_on": "2026-12-01",
+    "fetched_on": "2026-12-03",
     "rows": [
       {
         "brand": "Pastabilities",
@@ -872,7 +862,7 @@
       {
         "brand": "Barilla",
         "category": "Pasta, Sauces, Grain",
-        "description": "Barilla Fettuccine Pasta",
+        "description": "Barilla Elbows Pasta",
         "size": "16 oz",
         "price": 1.99,
         "on_sale": false,
@@ -892,7 +882,7 @@
       {
         "brand": "Barilla",
         "category": "Pasta, Sauces, Grain",
-        "description": "Barilla Elbows Pasta",
+        "description": "Barilla Fettuccine Pasta",
         "size": "16 oz",
         "price": 1.99,
         "on_sale": false,
@@ -910,16 +900,6 @@
         "unit": "oz"
       },
       {
-        "brand": "Kroger",
-        "category": "Pasta, Sauces, Grain",
-        "description": "Kroger\u00ae Thin Spaghetti Pasta",
-        "size": "16 oz",
-        "price": 1.33,
-        "on_sale": false,
-        "unit_price": 0.083,
-        "unit": "oz"
-      },
-      {
         "brand": "Barilla",
         "category": "Pasta, Sauces, Grain",
         "description": "Barilla Angel Hair Pasta",
@@ -927,6 +907,16 @@
         "price": 1.99,
         "on_sale": false,
         "unit_price": 0.124,
+        "unit": "oz"
+      },
+      {
+        "brand": "Kroger",
+        "category": "Pasta, Sauces, Grain",
+        "description": "Kroger\u00ae Thin Spaghetti Pasta",
+        "size": "16 oz",
+        "price": 1.33,
+        "on_sale": false,
+        "unit_price": 0.083,
         "unit": "oz"
       },
       {
@@ -960,16 +950,6 @@
         "unit": "oz"
       },
       {
-        "brand": "Kroger",
-        "category": "Pasta, Sauces, Grain",
-        "description": "Kroger\u00ae Lasagna Pasta",
-        "size": "16 oz",
-        "price": 1.99,
-        "on_sale": false,
-        "unit_price": 0.124,
-        "unit": "oz"
-      },
-      {
         "brand": "No Yolks",
         "category": "Pasta, Sauces, Grain",
         "description": "No Yolks Extra Broad Enriched Egg White Pasta",
@@ -977,6 +957,16 @@
         "price": 3.19,
         "on_sale": false,
         "unit_price": 0.266,
+        "unit": "oz"
+      },
+      {
+        "brand": "Kroger",
+        "category": "Pasta, Sauces, Grain",
+        "description": "Kroger\u00ae Lasagna Pasta",
+        "size": "16 oz",
+        "price": 1.99,
+        "on_sale": false,
+        "unit_price": 0.124,
         "unit": "oz"
       },
       {
@@ -1010,6 +1000,16 @@
         "unit": "oz"
       },
       {
+        "brand": "Barilla",
+        "category": "Pasta, Sauces, Grain",
+        "description": "Barilla Medium Pasta Shells",
+        "size": "16 oz",
+        "price": 1.99,
+        "on_sale": false,
+        "unit_price": 0.124,
+        "unit": "oz"
+      },
+      {
         "brand": "Kroger",
         "category": "Pasta, Sauces, Grain",
         "description": "Kroger\u00ae Salad Rainbow Twirls Pasta",
@@ -1018,27 +1018,17 @@
         "on_sale": false,
         "unit_price": 0.111,
         "unit": "oz"
-      },
-      {
-        "brand": "Barilla",
-        "category": "Pasta, Sauces, Grain",
-        "description": "Barilla Protein+ Penne Pasta",
-        "size": "14.5 oz",
-        "price": 3.19,
-        "on_sale": false,
-        "unit_price": 0.22,
-        "unit": "oz"
       }
     ]
   },
   "cereal": {
     "store": "Kroger - University Plaza (1 W Corry St, Cincinnati)",
     "zip_code": "45221",
-    "fetched_on": "2026-12-01",
+    "fetched_on": "2026-12-03",
     "rows": [
       {
         "brand": "Cheerios",
-        "category": "Other",
+        "category": "Other New",
         "description": "Big G Cereal Honey Nut Cheerios Gluten Free Cereal",
         "size": "10.8 oz",
         "price": 3.99,
@@ -1048,7 +1038,7 @@
       },
       {
         "brand": "Cinnamon Toast Crunch",
-        "category": "Other",
+        "category": "Other New",
         "description": "Big G Cereal Original Cinnamon Toast Crunch Breakfast Cereal",
         "size": "12 oz",
         "price": 3.99,
@@ -1058,7 +1048,7 @@
       },
       {
         "brand": "Lucky Charms",
-        "category": "Other",
+        "category": "Other New",
         "description": "Lucky Charms Gluten Free Frosted Oat & Marshmallow Cereal",
         "size": "10.5 oz",
         "price": 3.99,
@@ -1068,7 +1058,7 @@
       },
       {
         "brand": "Cheerios",
-        "category": "Other",
+        "category": "Other New",
         "description": "Big G Cereal Original Cheerios Gluten Free Cereal",
         "size": "8.9 oz",
         "price": 3.99,
@@ -1078,7 +1068,7 @@
       },
       {
         "brand": "Reese's Puffs",
-        "category": "Other",
+        "category": "Other New",
         "description": "Reese's Puffs Peanut Butter and Chocolate Whole Grain Breakfast Cereal",
         "size": "11.5 oz",
         "price": 3.99,
@@ -1088,7 +1078,7 @@
       },
       {
         "brand": "Post",
-        "category": "Other",
+        "category": "Other New",
         "description": "Post Cocoa Pebbles Chocolate Flavored Rice Cereal",
         "size": "11 oz",
         "price": 3.99,
@@ -1098,7 +1088,7 @@
       },
       {
         "brand": "Cinnamon Toast Crunch",
-        "category": "Other",
+        "category": "Other New",
         "description": "General Mills Cinnamon Toast Crunch Large Size Cereal",
         "size": "16.8 oz",
         "price": 5,
@@ -1108,7 +1098,7 @@
       },
       {
         "brand": "Cheerios",
-        "category": "Other",
+        "category": "Other New",
         "description": "Cheerios Toasted Whole Grain Oat Cereal",
         "size": "20 oz",
         "price": 7.49,
@@ -1118,7 +1108,7 @@
       },
       {
         "brand": "Chex",
-        "category": "Other",
+        "category": "Other New",
         "description": "Chex Gluten Free Cinnamon Sweetened Rice Cereal",
         "size": "12 oz",
         "price": 4.99,
@@ -1128,7 +1118,7 @@
       },
       {
         "brand": "Post",
-        "category": "Other",
+        "category": "Other New",
         "description": "Post Fruity Pebbles Cereal",
         "size": "15 oz",
         "price": 5.29,
@@ -1138,7 +1128,7 @@
       },
       {
         "brand": "Post",
-        "category": "Other",
+        "category": "Other New",
         "description": "Post The Original Grape-Nuts Cereal",
         "size": "20.5 oz",
         "price": 4.99,
@@ -1148,7 +1138,7 @@
       },
       {
         "brand": "Cocoa Puffs",
-        "category": "Other",
+        "category": "Other New",
         "description": "Cocoa Puffs Cereal",
         "size": "10.4 oz",
         "price": 3.99,
@@ -1158,7 +1148,17 @@
       },
       {
         "brand": "Post",
-        "category": "Other",
+        "category": "Other New",
+        "description": "Post Golden Crisp Cereal",
+        "size": "14.75 oz",
+        "price": 3.99,
+        "on_sale": false,
+        "unit_price": 0.271,
+        "unit": "oz"
+      },
+      {
+        "brand": "Post",
+        "category": "Other New",
         "description": "Post Marshmallow Fruity Pebbles Cereal",
         "size": "11 oz",
         "price": 3.99,
@@ -1168,7 +1168,7 @@
       },
       {
         "brand": "Corn Flakes",
-        "category": "Other",
+        "category": "Other New",
         "description": "Corn Flakes Cereal",
         "size": "12 oz",
         "price": 5.99,
@@ -1177,18 +1177,8 @@
         "unit": "oz"
       },
       {
-        "brand": "Post",
-        "category": "Other",
-        "description": "Post Cocoa Pebbles Cereal",
-        "size": "15 oz",
-        "price": 5.29,
-        "on_sale": false,
-        "unit_price": 0.353,
-        "unit": "oz"
-      },
-      {
         "brand": "Corn Flakes",
-        "category": "Other",
+        "category": "Other New",
         "description": "Corn Flakes Cereal",
         "size": "24 oz",
         "price": 6.99,
@@ -1197,23 +1187,23 @@
         "unit": "oz"
       },
       {
+        "brand": "Post",
+        "category": "Other New",
+        "description": "Post Cocoa Pebbles Cereal",
+        "size": "15 oz",
+        "price": 5.29,
+        "on_sale": false,
+        "unit_price": 0.353,
+        "unit": "oz"
+      },
+      {
         "brand": "Life",
-        "category": "Other",
+        "category": "Other New",
         "description": "Quaker Life Cereal Cinnamon Multigrain Breakfast Cereall",
         "size": "24.8 oz",
         "price": 5.79,
         "on_sale": false,
         "unit_price": 0.233,
-        "unit": "oz"
-      },
-      {
-        "brand": "Kroger",
-        "category": "Other",
-        "description": "Kroger\u00ae Shredded Wheat Cereal",
-        "size": "16.4 oz",
-        "price": 2.79,
-        "on_sale": false,
-        "unit_price": 0.17,
         "unit": "oz"
       }
     ]
@@ -1221,12 +1211,12 @@
   "chicken breast": {
     "store": "Kroger - University Plaza (1 W Corry St, Cincinnati)",
     "zip_code": "45221",
-    "fetched_on": "2026-12-01",
+    "fetched_on": "2026-12-03",
     "rows": [
       {
         "brand": "Heritage Farm",
         "category": "Meat & Seafood",
-        "description": "Heritage Farm Boneless Skinless Fresh Chicken Breast",
+        "description": "Heritage Farm\u00ae Boneless & Skinless Chicken Breasts with Rib Meat-Updated",
         "size": "1 lb",
         "price": 2.69,
         "on_sale": false,
@@ -1334,16 +1324,6 @@
         "unit": "oz"
       },
       {
-        "brand": "Perdue",
-        "category": "Meat & Seafood",
-        "description": "Perdue Perfect Portions Boneless Skinless Chicken Breasts",
-        "size": "1.5 lb",
-        "price": 8.99,
-        "on_sale": false,
-        "unit_price": 0.375,
-        "unit": "oz"
-      },
-      {
         "brand": "Gerber's Amish Farm",
         "category": "Meat & Seafood",
         "description": "Gerber's Amish Farm Gourmet Chicken Breasts",
@@ -1361,6 +1341,16 @@
         "price": 5.99,
         "on_sale": false,
         "unit_price": 0.374,
+        "unit": "oz"
+      },
+      {
+        "brand": "Perdue",
+        "category": "Meat & Seafood",
+        "description": "Perdue Perfect Portions Boneless Skinless Chicken Breasts",
+        "size": "1.5 lb",
+        "price": 8.99,
+        "on_sale": false,
+        "unit_price": 0.375,
         "unit": "oz"
       },
       {
@@ -1428,7 +1418,7 @@
   "ground beef": {
     "store": "Kroger - University Plaza (1 W Corry St, Cincinnati)",
     "zip_code": "45221",
-    "fetched_on": "2026-12-01",
+    "fetched_on": "2026-12-03",
     "rows": [
       {
         "brand": "Kroger",
@@ -1485,9 +1475,9 @@
         "category": "Meat & Seafood",
         "description": "Simple Truth\u2122 Natural Beef Burger Patties 6 Count",
         "size": "6 ct / 0.33 oz",
-        "price": 15.99,
-        "on_sale": true,
-        "unit_price": 2.665,
+        "price": 16.99,
+        "on_sale": false,
+        "unit_price": 2.832,
         "unit": "ct"
       },
       {
@@ -1595,7 +1585,7 @@
   "peanut butter": {
     "store": "Kroger - University Plaza (1 W Corry St, Cincinnati)",
     "zip_code": "45221",
-    "fetched_on": "2026-12-01",
+    "fetched_on": "2026-12-03",
     "rows": [
       {
         "brand": "Peanut Butter & Co.",
@@ -1758,16 +1748,6 @@
         "unit": "oz"
       },
       {
-        "brand": "Smucker's",
-        "category": "Condiment & Sauces",
-        "description": "Smucker's Natural Creamy Peanut Butter",
-        "size": "16 oz",
-        "price": 4.79,
-        "on_sale": false,
-        "unit_price": 0.299,
-        "unit": "oz"
-      },
-      {
         "brand": "Kroger",
         "category": "Condiment & Sauces",
         "description": "Kroger\u00ae Crunchy Peanut Butter",
@@ -1776,13 +1756,23 @@
         "on_sale": true,
         "unit_price": 0.094,
         "unit": "oz"
+      },
+      {
+        "brand": "Smucker's",
+        "category": "Condiment & Sauces",
+        "description": "Smucker's Natural Creamy Peanut Butter",
+        "size": "16 oz",
+        "price": 4.79,
+        "on_sale": false,
+        "unit_price": 0.299,
+        "unit": "oz"
       }
     ]
   },
   "orange juice": {
     "store": "Kroger - University Plaza (1 W Corry St, Cincinnati)",
     "zip_code": "45221",
-    "fetched_on": "2026-12-01",
+    "fetched_on": "2026-12-03",
     "rows": [
       {
         "brand": "Simply",
@@ -1867,7 +1857,7 @@
       {
         "brand": "Tropicana",
         "category": "test1",
-        "description": "Tropicana Orange Juice No Pulp with Calcium + Vitamin D 52 oz Bottle",
+        "description": "Tropicana Pure Premium Non GMO, Original No Pulp Orange Fruit Juice",
         "size": "52 fl oz",
         "price": 4.49,
         "on_sale": false,
@@ -1887,7 +1877,7 @@
       {
         "brand": "Tropicana",
         "category": "test1",
-        "description": "Tropicana Pure Premium Non GMO, Original No Pulp Orange Fruit Juice",
+        "description": "Tropicana Orange Juice No Pulp with Calcium + Vitamin D 52 oz Bottle",
         "size": "52 fl oz",
         "price": 4.49,
         "on_sale": false,
@@ -1897,11 +1887,21 @@
       {
         "brand": "Florida's Natural",
         "category": "test1",
-        "description": "Florida's Natural Growers Style Orange Juice",
+        "description": "Florida's Natural Original Orange Juice No Pulp",
         "size": "64 fl oz",
-        "price": 3.79,
+        "price": 4.79,
         "on_sale": false,
-        "unit_price": 0.059,
+        "unit_price": 0.075,
+        "unit": "fl oz"
+      },
+      {
+        "brand": "Florida's Natural",
+        "category": "test1",
+        "description": "Florida's Natural Original Orange Juice No Pulp",
+        "size": "64 fl oz",
+        "price": 4.79,
+        "on_sale": false,
+        "unit_price": 0.075,
         "unit": "fl oz"
       },
       {
@@ -1917,21 +1917,11 @@
       {
         "brand": "Florida's Natural",
         "category": "test1",
-        "description": "Florida's Natural Original Orange Juice No Pulp",
+        "description": "Florida's Natural Growers Style Orange Juice",
         "size": "64 fl oz",
-        "price": 4.79,
+        "price": 3.79,
         "on_sale": false,
-        "unit_price": 0.075,
-        "unit": "fl oz"
-      },
-      {
-        "brand": "Florida's Natural",
-        "category": "test1",
-        "description": "Florida's Natural Original Orange Juice No Pulp",
-        "size": "64 fl oz",
-        "price": 4.79,
-        "on_sale": false,
-        "unit_price": 0.075,
+        "unit_price": 0.059,
         "unit": "fl oz"
       },
       {
@@ -1959,7 +1949,7 @@
   "milk": {
     "store": "Kroger - University Plaza (1 W Corry St, Cincinnati)",
     "zip_code": "45221",
-    "fetched_on": "2026-12-01",
+    "fetched_on": "2026-12-03",
     "rows": [
       {
         "brand": "A2 Milk",
@@ -2132,16 +2122,6 @@
         "unit": "fl oz"
       },
       {
-        "brand": "Kroger",
-        "category": "Beverages",
-        "description": "Kro Lactose Free Ff Milk",
-        "size": "1 lb",
-        "price": 3.49,
-        "on_sale": false,
-        "unit_price": 0.218,
-        "unit": "oz"
-      },
-      {
         "brand": "Simple Truth Organic",
         "category": "Beverages",
         "description": "Simple Truth Organic\u2122 Whole Milk with DHA Omega-3",
@@ -2150,6 +2130,16 @@
         "on_sale": false,
         "unit_price": 0.078,
         "unit": "fl oz"
+      },
+      {
+        "brand": "Kroger",
+        "category": "Beverages",
+        "description": "Kro Lactose Free Ff Milk",
+        "size": "1 lb",
+        "price": 3.49,
+        "on_sale": false,
+        "unit_price": 0.218,
+        "unit": "oz"
       },
       {
         "brand": "Darigold",
@@ -2166,7 +2156,7 @@
   "white rice": {
     "store": "Kroger - University Plaza (1 W Corry St, Cincinnati)",
     "zip_code": "45221",
-    "fetched_on": "2026-12-01",
+    "fetched_on": "2026-12-03",
     "rows": [
       {
         "brand": "RiceSelect",
@@ -2343,7 +2333,7 @@
   "ground coffee": {
     "store": "Kroger - University Plaza (1 W Corry St, Cincinnati)",
     "zip_code": "45221",
-    "fetched_on": "2026-12-01",
+    "fetched_on": "2026-12-03",
     "rows": [
       {
         "brand": "Seattle's Best Coffee",
